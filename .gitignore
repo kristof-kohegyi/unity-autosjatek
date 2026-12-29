@@ -1,0 +1,33 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild*/
+/venv/
+.vs/
+.idea/
+*.sln
+*.csproj
+*.user
+*.suo
+*.unitypackage
+*.log
+*.tmp
+*.pdb
+*.exe
+*.zip
+*.rar
+*.keystore
+.env
+Assets/CartoonTracksPack1*
+Assets/ARCADE - FREE Racing Car*
+Assets/Car Engine Sound - i6 German Free*
+Assets/Race Car Package*
+Assets/Free UI Click Sound Effects Pack*
+Assets/TextMesh Pro*
+Assets/car_materials*
+Assets/music*
+Assets/speedometer*
+Assets/Scenes/Smoke.png*
+Assets/Scenes/letöltés.png*
